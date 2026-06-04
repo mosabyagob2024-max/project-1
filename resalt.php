@@ -109,18 +109,7 @@ if(isset($_POST['upd'])){
     header("location: resalt.php");
 }
  ?>
- <form method= 'POST'>
-<div>
-   <input type="text" placeholder="الاسم...." name='name' id='name'>
-	<input type="text" placeholder="بريد الالكتروني" name='email' id='email'>
-	<input type="text" name='stdnember' id='stdnember' placeholder="رقم الطالب"><br><br>
-	<input type="text" name='studyyear' id='studyyear' placeholder="سنة الدراسي">
-    <input type="text" name='batchname' id='batchname' placeholder="اسم الدفعة">
-   <br><br>
-     <input type="submit" value="تعديل" name ='updet'>
-     <input type="submit" value="حذف" name ='del'>
-     <input type="submit" value="اضافة" name ='add'>
-</div>
+ 
 <table id='tbl'>
                   <tr>
                   <th>الاسم</th>
@@ -145,19 +134,6 @@ if(isset($_POST['upd'])){
                 ?>
 </table> 
 </form>
-<script>
-    var tbl = document.getElementById("tbl");
-    for(var x = 1 ; x < tbl.rows.length ; x++){
 
-        tbl.rows[x].onclick = function(){
-            document.getElementById("name").value = this.cells[0].innerHTML;
-            document.getElementById("email").value = this.cells[1].innerHTML;
-            document.getElementById("stdnember").value = this.cells[2].innerHTML;
-            document.getElementById("studyyear").value = this.cells[3].innerHTML;
-            document.getElementById("batchname").value = this.cells[4].innerHTML;
-        
-        }
-    }
-</script>
 </body>
 </html>
